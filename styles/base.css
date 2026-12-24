@@ -187,3 +187,20 @@ body {
     src: url("./../fonts/Montserrat-Bold.woff2") format('woff2');
     font-weight: 700;
 }
+/* Keyboard navigation: skip link is visible only on focus */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  padding: 10px 16px;
+  background: #36bcf7;
+  color: #171321;
+  font-weight: 600;
+  border-radius: 0 0 8px 0;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0;
+}
