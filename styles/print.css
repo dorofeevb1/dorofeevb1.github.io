@@ -1,0 +1,34 @@
+/* Print stylesheet: resume-friendly black-on-white output */
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  #bg-canvas,
+  .lang-item,
+  .marquee,
+  .px-marquee,
+  .skip-link,
+  button {
+    display: none !important;
+  }
+
+  a {
+    color: #000000 !important;
+    text-decoration: underline;
+  }
+
+  section,
+  article,
+  .card,
+  li {
+    break-inside: avoid;
+  }
+
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+}
