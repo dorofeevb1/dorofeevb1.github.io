@@ -1,0 +1,17 @@
+{
+  "name": "Bogdan Dorofeev — Frontend Developer",
+  "short_name": "Dorofeev CV",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171321",
+  "theme_color": "#171321",
+  "icons": [
+    {
+      "src": "./icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
