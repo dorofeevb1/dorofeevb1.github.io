@@ -22,10 +22,14 @@ index.html            # single page: markup, inline theme and i18n scripts
 styles/base.css       # base styles
 styles/home-critical.css  # critical (above-the-fold) styles
 styles/home.css       # remaining layout styles
+styles/print.css      # print stylesheet
 icons/                # SVG icons and favicon
 img/                  # profile photo and project images
 fonts/                # Montserrat woff2 (Medium, SemiBold, Bold)
 files/                # resume.pdf, resume.docx
+404.html              # custom GitHub Pages 404 page
+manifest.webmanifest  # web app manifest
+scripts/check.mjs     # static site checks run in CI
 robots.txt
 sitemap.xml
 ```
@@ -42,10 +46,15 @@ npx serve .
 
 Then open http://localhost:8080.
 
+## CI
+
+`.github/workflows/ci.yml` runs `node scripts/check.mjs` on pushes to `main` and on pull requests.
+
 ## Deployment
 
 Push to `main`: GitHub Pages publishes the repository root automatically.
 
 ## License
 
-Personal project — content (resume, text, photos) is not licensed for reuse.
+Source code is available under the [MIT License](LICENSE).
+Personal content (resume text, photos, PDF/DOCX files) is © Bogdan Dorofeev and is not covered by the MIT License.
