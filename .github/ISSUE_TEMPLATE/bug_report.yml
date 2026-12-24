@@ -1,0 +1,31 @@
+name: Bug report
+description: Что-то сломалось на сайте
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Страница / секция
+      placeholder: https://dorofeevb1.github.io/#projects
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Что произошло
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что ожидалось
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Браузер / устройство
+      options:
+        - Chrome desktop
+        - Firefox desktop
+        - Safari / iOS
+        - Mobile Chrome
+        - Другое
